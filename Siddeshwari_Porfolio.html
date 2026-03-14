@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Siddeshwari | Portfolio</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+background:#f4f6f9;
+color:#333;
+}
+
+header{
+background:linear-gradient(to right,#00adb5,#393e46);
+color:white;
+padding:20px 0;
+position:sticky;
+top:0;
+}
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+width:90%;
+margin:auto;
+}
+
+nav h2{
+color:white;
+}
+
+nav ul{
+list-style:none;
+display:flex;
+gap:20px;
+}
+
+nav ul li a{
+color:white;
+text-decoration:none;
+font-weight:bold;
+}
+
+nav ul li a:hover{
+color:#00adb5;
+}
+
+section{
+padding:60px 10%;
+}
+
+.hero{
+display:flex;
+align-items:center;
+justify-content:center;
+flex-direction:column;
+text-align:center;
+height:90vh;
+background:linear-gradient(to right,#00adb5,#393e46);
+color:white;
+}
+
+.hero h1{
+font-size:48px;
+margin-bottom:10px;
+}
+
+.hero p{
+font-size:20px;
+}
+
+.btn{
+margin-top:20px;
+padding:12px 25px;
+background:white;
+color:#00adb5;
+text-decoration:none;
+border-radius:5px;
+font-weight:bold;
+}
+
+h2{
+margin-bottom:20px;
+color:#00adb5;
+}
+
+.skills-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(150px,1fr));
+gap:15px;
+}
+
+.skill{
+background:white;
+padding:15px;
+text-align:center;
+border-radius:8px;
+box-shadow:0 3px 10px rgba(0,0,0,0.1);
+}
+
+.project-card{
+background:white;
+padding:20px;
+border-radius:8px;
+box-shadow:0 3px 10px rgba(0,0,0,0.1);
+}
+ .project-card ul{
+    list-style: none;
+    margin-left: 10px;
+ }
+.project-card h3{
+    padding: 10px;
+}
+.project-card p{
+     padding: 10px;
+}
+.education p{
+margin-bottom:10px;
+}
+
+.certifications ul{
+margin-left:20px;
+}
+
+.contact{
+text-align:center;
+
+}
+
+footer{
+text-align:center;
+padding:20px;
+background:#111;
+color:white;
+margin-top:40px;
+}
+
+@media(max-width:768px){
+
+.hero h1{
+font-size:32px;
+}
+
+nav ul{
+display:none;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<nav>
+<h2>Siddeshwari Anishetty</h2>
+
+<ul>
+<li><a href="#about">About</a></li>
+<li><a href="#skills">Skills</a></li>
+<li><a href="#projects">Projects</a></li>
+<li><a href="#education">Education</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+
+</nav>
+</header>
+
+<section class="hero">
+<h1>Hello, I'm Siddeshwari</h1>
+<p>Aspiring Frontend & Python Developer</p>
+<a href="#contact" class="btn">Contact Me</a>
+<a href="Siddeshwari resume(IT) (1).pdf" class="btn" download>Download Resume</a>
+</section>
+
+<section id="about">
+<h2>About Me</h2>
+<p>
+Motivated B.Sc (MPC) student with a strong interest in IT and programming,currently 
+building skills in Python Programming and Web Technologies. Seeking an entry-level 
+opportunity where I can apply problem-solving skills, learn new technologies, and grow 
+as an IT professional.
+</p>
+</section>
+
+<section id="skills">
+<h2>Skills</h2>
+
+<div class="skills-grid">
+
+<div class="skill">Python</div>
+<div class="skill">HTML</div>
+<div class="skill">CSS</div>
+<div class="skill">JavaScript</div>
+<div class="skill">Django</div>
+<div class="skill">SQL</div>
+<!-- <div class="skill">MS Word</div> -->
+<!-- <div class="skill">MS Excel</div> -->
+
+</div>
+</section>
+
+<section id="projects">
+<h2>Projects</h2>
+
+<div class="project-card">
+
+<h3>Secure Bank Management System</h3>
+
+<p>
+Developed a Django based banking application to manage customer accounts, 
+transactions, and balances. Implemented user account creation, 
+deposits, withdrawals, and fund transfer features. 
+</p>
+
+<ul>
+<li>Account Creation</li>
+<li>Deposit & Withdrawal</li>
+<li>Fund Transfer</li>
+</ul>
+
+<p><strong>Technologies:</strong> Python, Django, SQLite</p>
+
+</div>
+
+</section>
+
+<section id="education" class="education">
+<h2>Education</h2>
+
+<p><strong>B.Sc (MPC)</strong> – Government Degree College, Bichkunda (2022–2025) – 78.76%</p>
+
+<p><strong>Intermediate (MPC)</strong> – TSMS College, Menoor (2020–2022) – 77.9%</p>
+
+<p><strong>SSC</strong> – Orchids High School, Bichkunda (2020) – 95%</p>
+
+</section>
+
+<section class="certifications">
+<h2>Certifications</h2>
+
+<ul>
+<li>Jignasa Student Project Certificate – Govt. of Telangana</li>
+<li>RASTA Road Safety Drawing Certificate – Govt. of Telangana</li>
+<li>PGDCA Course Certificate</li>
+</ul>
+
+</section>
+
+
+<section id="contact" class="contact">
+<h2>Contact</h2>
+
+<p>Languages: Kannada | English | Telugu | Marathi</p>
+<p>Email: anishettydattu@gmail.com</p>
+<p>Phone: +91 7093298150</p>
+<p>linkedIn: <a href="https://www.linkedin.com/in/siddeshwari-anishetty-1185793a7/">https://www.linkedin.com/in/siddeshwari-anishetty-1185793a7/</a></p>
+<p>GitHub: <a href="https://github.com/Siddeshwari235">https://github.com/Siddeshwari235</a></p>
+
+
+
+
+</section>
+
+<footer>
+<p>© 2025 Siddeshwari | Portfolio</p>
+</footer>
+
+<script>
+
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+anchor.addEventListener("click", function(e) {
+e.preventDefault();
+document.querySelector(this.getAttribute("href")).scrollIntoView({
+behavior: "smooth"
+});
+});
+});
+
+</script>
+
+</body>
+</html>
